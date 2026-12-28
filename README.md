@@ -46,6 +46,9 @@ The stereo tells SWC buttons apart by the resistance between `KEY1` and ground. 
 | Pin 10, through 11.3 kΩ | KEY1 (mute)        |
 | Uno GND                 | Stereo GND         |
 
+## Connection diagram (Arduino Uno)
+
+```mermaid
 flowchart LR
   subgraph ENC[Rotary encoder]
     A[Outer terminal A]
@@ -74,6 +77,7 @@ flowchart LR
   P9 ---|3.6 kΩ| KEY
   P10 ---|11.3 kΩ| KEY
   G --- SG
+```
 
 ## Code (Arduino Uno)
 

@@ -27,6 +27,7 @@ The stereo tells SWC buttons apart by the resistance between `KEY1` and ground. 
 - Resistors: 1.8 kΩ, 3.6 kΩ, 11.3 kΩ
 - USB cable for 5 V power
 - Optional: two 0.1 µF capacitors for extra debouncing
+- **PS: any ersistor works as long as the three are completely different**
 
 **Before you start**
 
